@@ -1,0 +1,5 @@
+model=claude-haiku-4-5
+MAX_TOKENS=1024
+NUM_RUNS=10
+pass_rate=20.00
+timestamp=Mon Dec  8 18:18:47 2025
